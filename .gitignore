@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# ---- 运行时缓存（城市列表 / 片单 / 详情 / 海报），程序会自动重建 ----
+# 数据库 douban.db 与海报 posters/ 都在 cache/ 下，属于本地产物，不进仓库
+cache/
+
+# ---- 打包产物 ----
+# dist/ 是产物 exe；build/<程序名>/ 是 PyInstaller 每次构建的中间目录（几十 MB）
+dist/
+dist_win/
+build/*/
+build/_build.log
+
+# PyInstaller 自动生成的 spec：写死了本机绝对路径，换台机器就不能用，
+# 由 build/build_exe.py 维护打包参数，因此不纳入版本库
+*.spec
+*.spec.bak
+
+# 运行时由 src/ui/appicon.py 现画的图标，二进制产物不入库
+assets/app.ico
+
+# PyCharm 建数据源时会生成空的 identifier.sqlite
+identifier.sqlite
+
+# ---- 编辑器 / 系统 ----
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+~$*
