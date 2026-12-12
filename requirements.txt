@@ -1,0 +1,6 @@
+# 运行依赖（Python 3.10 以上，开发环境 3.13.7）
+PySide6>=6.6
+requests>=2.31
+lxml>=5.0
+cssselect>=1.2      # lxml 的 CSS 选择器支持（lxml.cssselect 依赖它）
+certifi>=2024.2     # requests 的 CA 根证书，打包时需显式带上
